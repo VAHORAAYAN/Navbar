@@ -1,0 +1,43 @@
+body{
+    background-color: antiquewhite;
+}
+.header{
+    background-color: aqua;
+    height: 90px;
+    width: 100%;
+    display: flex;
+}
+.header .logo img{
+    height: 50px;
+    width: 50px;
+    border-radius: 100%;
+    margin: 10px;
+    margin-left: 100px;
+}
+.header .nav ul li{
+    list-style-type: none;    /* circle remove*/
+    margin: 5px;
+    background-color: white;
+    font-size: large;
+    font-weight: 800;
+    border-radius: 60px;
+    padding: 9px;
+    border: 2px solid red;
+}
+.header .nav ul li a{
+    text-decoration: none;  /* underline remove*/
+}
+.header .nav ul{
+    display: inline-flex;   
+}
+.header .nav {
+    margin-left: 700px;   
+}
+
+.header .nav ul li:hover{
+    background-color: chartreuse;
+    transition: all 0.9s linear;
+}
+.header .nav ul li a:hover{
+    color: red
+}
